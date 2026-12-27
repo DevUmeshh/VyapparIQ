@@ -132,14 +132,15 @@ Possible next steps include richer quantity-based analysis, configurable busines
 Fork the repository, create a branch, install the development requirements, run the tests, and open a pull request with a focused change and a short explanation. Please keep financial terminology accurate and preserve the aggregate-only AI boundary.
 
 ```powershell
-git init
+git clone YOUR_FORK_URL
+cd VyapparIQ
+git checkout -b fix/your-change
+pytest
 git add .
-git commit -m "Initial VyapaarIQ release"
-git branch -M main
-git remote add origin YOUR_REPOSITORY_URL
-git push -u origin main
+git commit -m "Describe your focused change"
+git push -u origin fix/your-change
 ```
 
 ## License and Attribution
 
-VyapaarIQ is released under the MIT License. It uses Streamlit, Pandas, NumPy, Plotly, OpenAI's Python SDK, Pydantic, python-dotenv, ReportLab, and pytest under their respective licenses. The default model is an open-weight Gemma model accessed through OpenRouter; review the applicable model and provider terms before distribution.
+VyapaarIQ is released under the MIT License. It uses Streamlit, Pandas, NumPy, Plotly, Requests, Pydantic, python-dotenv, ReportLab, and pytest under their respective licenses. The default model is an open-weight Gemma model accessed through OpenRouter; review the applicable model and provider terms before distribution.
